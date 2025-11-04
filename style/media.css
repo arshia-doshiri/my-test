@@ -1,0 +1,141 @@
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+    padding-bottom: 50px;
+    height: max-content;
+  }
+  .text {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    text-align: center;
+  }
+  .text h2 {
+    font-size: 1.5rem;
+    line-height: 2;
+  }
+  .text h1 {
+    font-size: 2rem;
+  }
+  .text p {
+    margin-top: 30px;
+  }
+  .under-line {
+    margin: auto;
+  }
+  .sotialmedia {
+    margin-top: 23px;
+    width: 100%;
+    justify-content: space-evenly;
+  }
+  .sotialmedia-icon {
+    font-size: 1rem;
+  }
+  .ax {
+    display: none;
+  }
+  .card {
+    animation: none;
+    box-shadow: 0 0px 3px var(--asaid-color), 0 0px 3px var(--hover);
+  }
+  .card-container {
+    width: 70%;
+  }
+  .card-section-service {
+    flex-direction: column;
+    overflow: hidden;
+  }
+  #card-section-service-revers {
+    flex-direction: column;
+  }
+  .img-box-service {
+    width: 100%;
+    height: 500%;
+    background-size: 33%;
+    background-position: center;
+  }
+  /* /////////text-box-service//////////// */
+  .text-box-service {
+    height: 50%;
+    margin: auto;
+  }
+  .text-box-service h2 {
+    font-size: 1.5rem;
+  }
+  .text-box-service p {
+    font-size: 1rem;
+    text-decoration: none;
+  }
+  /* /////////text-box-service--end//////////// */
+  #project h1 {
+    font-size: 2rem;
+  }
+  .contact-us-footer {
+    display: none;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .container {
+    height: 100vh;
+    flex-direction: column-reverse;
+    padding-bottom: 50px;
+    /* background-color: rgba(127, 255, 212, 0.131); */
+    background-image: url(../img/Arshia.JPG);
+    background-size: cover;
+  }
+  .text {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.638);
+    backdrop-filter: blur(5px);
+    z-index: 1;
+  }
+  .text p {
+    font: 1.5rem;
+    line-height: 2.5;
+  }
+  .under-line {
+    margin: auto;
+  }
+  .sotialmedia {
+    margin-top: 40px;
+    width: 100%;
+    height: 5rem;
+    justify-content: space-evenly;
+  }
+  .sotialmedia-icon i {
+    font-size: 1.5rem;
+  }
+  .ax {
+    width: 100%;
+    height: 100%;
+  }
+  .ax .ghab {
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    border: 2px solid black;
+    z-index: 0;
+    box-shadow: none;
+    background-image: none;
+
+    /* display: none; */
+  }
+  .card {
+    animation: none;
+    box-shadow: 0 0px 5px var(--asaid-color), 0 0px 5px var(--hover);
+  }
+  .contact-us-footer {
+    height: 40vh;
+  }
+  .text-te-em {
+    display: none;
+  }
+  .gmail-chose {
+    margin-top: 3rem;
+    width: 80%;
+  }
+}
